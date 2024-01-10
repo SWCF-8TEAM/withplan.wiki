@@ -6,7 +6,7 @@
 💟[코드 컨벤션](https://github.com/SWCF-8TEAM/taskify/wiki/%F0%9F%92%9F%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)<br>
 💟[Git & Commit 규칙](https://github.com/SWCF-8TEAM/taskify/wiki/%F0%9F%92%9FGit-&-Commit-%EA%B7%9C%EC%B9%99) <br>
 <br>
-📙[스토리보드](https://github.com/SWCF-8TEAM/taskify/wiki/%F0%9F%93%99%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B3%B4%EB%93%9C)
+📙[스토리보드](https://github.com/SWCF-8TEAM/taskify/wiki/%F0%9F%93%99%EC%8A%A4%ED%86%A0%EB%A6%AC%EB%B3%B4%EB%93%9C) <br>
 ✨[Lesson Learned](https://github.com/SWCF-8TEAM/taskify/wiki/%E2%9C%A8-Lesson-Learned) <br>
 ❗[Error Log](https://github.com/SWCF-8TEAM/taskify/wiki/%E2%9D%97-Error-Log) <br>
 
