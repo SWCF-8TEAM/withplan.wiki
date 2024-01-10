@@ -1,5 +1,3 @@
-# Git & Commit 규칙
-
 ## Git Flow & Merge
 
 * Semi Git Flow 방식 : main / develop / feature/내용(브랜치명 예시: feature/button-layout → 상세 내용은 kebab-case로 작성)
