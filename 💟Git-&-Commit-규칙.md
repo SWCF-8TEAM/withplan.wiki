@@ -1,6 +1,7 @@
 ## Git Flow & Merge
 
-* Semi Git Flow 방식 : main / develop / feature/내용(브랜치명 예시: feature/button-layout → 상세 내용은 kebab-case로 작성)
+* Semi Git Flow 방식 : main / develop / feature/내용 <br>
+(브랜치명 예시: feature/button-layout → 상세 내용은 kebab-case로 작성)
 
 * Merge는 2인 이상 Approval 이후 본인이 머지
 
